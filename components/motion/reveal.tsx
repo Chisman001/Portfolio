@@ -21,6 +21,9 @@ export function Reveal({ children, className, delayMs = 0 }: RevealProps) {
       "(prefers-reduced-motion: reduce)"
     ).matches
 
+    if (!prefersReduced)
+      document.documentElement.classList.add("js-reveal")
+
     if (prefersReduced) {
       node.classList.add("is-visible")
       return

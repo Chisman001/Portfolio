@@ -73,6 +73,11 @@
 
 @layer components {
   .reveal {
+    opacity: 1;
+    transform: none;
+  }
+
+  html.js-reveal .reveal {
     opacity: 0;
     transform: translateY(24px);
     transition:
@@ -80,7 +85,7 @@
       transform 0.55s ease-out;
   }
 
-  .reveal.is-visible {
+  html.js-reveal .reveal.is-visible {
     opacity: 1;
     transform: translateY(0);
   }
@@ -133,7 +138,8 @@
   }
 
   .reveal,
-  .reveal.is-visible {
+  html.js-reveal .reveal,
+  html.js-reveal .reveal.is-visible {
     opacity: 1;
     transform: none;
     transition: none;
