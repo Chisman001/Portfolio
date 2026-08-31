@@ -3,7 +3,7 @@ import { Award } from "lucide-react"
 import { Reveal } from "@/components/motion/reveal"
 import { Section, SectionHeading } from "@/components/layout/section"
 import { Button } from "@/components/ui/button"
-import { allCertifications, certifications } from "@/content/certifications"
+import { certifications } from "@/content/certifications"
 import { site } from "@/content/site"
 
 export function Certifications() {
@@ -12,7 +12,7 @@ export function Certifications() {
       <SectionHeading
         eyebrow="Certifications"
         title="Credentials"
-        description={`Selected Anthropic credentials from ${allCertifications.length} completed courses. The rest are in the credential folder.`}
+        description={`Anthropic credentials from ${certifications.length} completed courses.`}
       />
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-2">
         {certifications.map((certification, index) => (
@@ -52,7 +52,7 @@ export function Certifications() {
               target="_blank"
               rel="noreferrer"
             >
-              View all credentials
+              Browse credential folder
             </a>
           </Button>
         </div>
